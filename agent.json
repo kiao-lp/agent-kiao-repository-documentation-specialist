@@ -2,13 +2,13 @@
   "id": "51dbead8-068b-4f16-b3b7-38dfa0966ad5",
   "name": "KIAO Repository Documentation Specialist",
   "harness": "codex",
-  "createdAt": "2026-11-29T18:31:41.52647358Z",
-  "updatedAt": "2026-11-29T18:31:41.52647358Z",
-  "revision": 1,
   "harnesses": [
     "codex",
     "muse",
     "claude",
     "pi"
-  ]
+  ],
+  "createdAt": "2026-11-29T18:31:41.52647358Z",
+  "updatedAt": "2026-11-29T18:32:42.875910375Z",
+  "revision": 2
 }
