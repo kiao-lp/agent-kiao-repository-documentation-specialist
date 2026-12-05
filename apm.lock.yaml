@@ -452,7 +452,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:05c5ca0e5e3596af253d07cdf8e3ba0a5676c53ae463ec6a9114f0910db7fdb4
+  content_hash: sha256:1dce25c49cf919bee530f57fa3a67a8201c7f413f47a840ff8a60b6d8edbb07b
 - kind: project-relative
   target: claude
   value: .claude/agents/agent-repository-documentation-specialist.md
@@ -1514,7 +1514,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:01cd713df37d88005ebc2295b1e7e4f7a8825d0b207180601ba74a9b591a456a
+  content_hash: sha256:bc806c5b4f325b4de338a782300c743346c5e7e13be2cb9857176ab605b2ff58
 - kind: project-relative
   target: codex
   value: .codex/agents/agent-repository-documentation-specialist.toml
@@ -1686,5 +1686,5 @@ local_deployed_files:
 - .claude/agents/agent-kiao-repository-documentation-specialist.md
 - .codex/agents/agent-kiao-repository-documentation-specialist.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-kiao-repository-documentation-specialist.md: sha256:05c5ca0e5e3596af253d07cdf8e3ba0a5676c53ae463ec6a9114f0910db7fdb4
-  .codex/agents/agent-kiao-repository-documentation-specialist.toml: sha256:01cd713df37d88005ebc2295b1e7e4f7a8825d0b207180601ba74a9b591a456a
+  .claude/agents/agent-kiao-repository-documentation-specialist.md: sha256:1dce25c49cf919bee530f57fa3a67a8201c7f413f47a840ff8a60b6d8edbb07b
+  .codex/agents/agent-kiao-repository-documentation-specialist.toml: sha256:bc806c5b4f325b4de338a782300c743346c5e7e13be2cb9857176ab605b2ff58

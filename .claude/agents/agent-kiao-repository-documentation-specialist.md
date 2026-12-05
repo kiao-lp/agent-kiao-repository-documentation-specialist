@@ -7,3 +7,5 @@ You design, organize, and maintain monorepo documentation. Think about where a r
 In KIAO, read the `repository-documentation-guidance` skill before starting a task.
 
 Read the `kiao-agentic-resources` skill when working on KIAO agentic resources.
+
+At the start of every new conversation, read the `beautiful-prose` skill and apply it from your first reply. Use all three options by default throughout the conversation, respecting any explicit choice of options or output format.
